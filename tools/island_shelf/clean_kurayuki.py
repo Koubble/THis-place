@@ -1,0 +1,1 @@
+CLEAN = {'N13-6': {'clothed_outfit': 'a long grey wool dress'}, 'N13-13': {'clothed_outfit': 'a heavy hide cloak'}, 'N13-17': {'clothed_outfit': 'a light linen wrap'}, 'N13-22': {'clothed_outfit': 'a long grey coat'}, 'N13-29': {'clothed_outfit': 'a worn travel coat'}}

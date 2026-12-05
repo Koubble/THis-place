@@ -198,7 +198,7 @@ SWIM_PLACE = re.compile(r"\bbath|\bspa\b|\bpools\b|\bbeach\b|\bcove\b|\bshore\b(
 
 # Adult-venue workers and people who sell themselves (brothel, parlour, tent, salon and lodging-house staff, companions,
 # hustlers, alley and street folk, homeless) also get one: lingerie, drawers or ragged underwear is their normal state.
-ADULT_ROLE = re.compile(r"madam|madame|hostess|\bworker\b|companion|works the arch|works there|hustler|"
+ADULT_ROLE = re.compile(r"company for coin|madam|madame|hostess|\bworker\b|companion|works the arch|works there|hustler|"
                         r"offers (himself|herself|company)|\bselling\b|sells (his|her) nights|chosen (man|woman)|"
                         r"rent in kind|woman of the (back )?lane|available|host of the tent|rarer appetites|girl (from|who)|house's one man|\bescort\b|courtesan|sells smiles|slipping into the dunes|girl slipping|girl meeting|halkopino gap|mudflat girl in the gap|in need of the money|gutter runnel|camp girl in|in the alley|sells (his|her) (nights|evenings)|sells hustles|woman of the (arena )?fringe", re.I)
 ADULT_PLACE = re.compile(r"lattice|late lanterns|shared rite|whisper salon|decanter|silk cellar|ruby parlour|red shutter|"
@@ -206,13 +206,13 @@ ADULT_PLACE = re.compile(r"lattice|late lanterns|shared rite|whisper salon|decan
 ADULT_STAFF = re.compile(r"attendant|keeper|cellarman|\bhost\b|hostess|madam|\bgirl\b|house's one man", re.I)
 ALLEY_PLACE = re.compile(r"back alley", re.I)
 # venues where everyone listed is an adult worker
-ADULT_VENUE = re.compile(r"crimson crypt|\bdomino\b|discreet suite|oubliette|\bunmasked\b|murmur booths|twilight revel|\bsmoulder\b|"
+ADULT_VENUE = re.compile(r"glass alley|velvet hull|booking hall|crimson crypt|\bdomino\b|discreet suite|oubliette|\bunmasked\b|murmur booths|twilight revel|\bsmoulder\b|"
                          r"peephole|rouge vestibule|private stakes|redemption rail|laurel chambers|scale boudoir|collectors snug|"
                          r"sixpenny cots|poppy den|jasmine house|saffron house|cypress majlis|ember divan|unlicensed entrance|"
                          r"obligation dormitory|hidden arbour|mirrored hall|hourly cabins|pillars below|ninth bolt|companions' agency|"
                          r"hushed apartments|frosted cubicles|starlit cottages|lamplit sampan|oleander bower|doffing vestry|\bquadrille\b|"
                          r"\bfelze\b|grille confessionals|dare peristyle|mermaids cradle|hammock tiers|moidore divans|kindling closets|makuusali kamarit|seuralaisten row|doze tarpaulins|bulrush nooks|visitation latticework|harlequinade masquerade|plush boudoirs|moonheat hideaway|campaign consorts|mating copse|werg nischen|cercle loup noir|scellees souterrains|honeyed amber ottoman|subjugation vault|soft voices recess", re.I)
-NOT_ADULT = {"E03-33", "E08-8", "E12-6", "E12-27", "E05-26", "S05-12", "S05-W3", "S06-25", "S05-16", "W05-13"}  # Dagmar: hostess of a social circle, not an adult worker
+NOT_ADULT = {"E03-33", "E08-8", "E12-6", "E12-27", "E05-26", "S05-12", "S05-W3", "S06-25", "S05-16", "W05-13", "E13-27", "W13-46", "W14-24"}  # Dagmar: hostess of a social circle, not an adult worker
 
 
 RAGGED = re.compile(r"selling|desperate|homeless|alley|street|sells (his|her) nights|lane|hustler|thief|drunk|pickpocket", re.I)
