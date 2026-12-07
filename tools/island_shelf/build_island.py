@@ -148,8 +148,6 @@ def core(r):
     her = "her" if woman else "his"
     ancient = people == "stone-folk" and age >= 100
     head = f"{r['name']}, an ancient {people} {sw}" if ancient else f"{r['name']}, {pa}-year-old {people} {sw}"
-    if pa >= 40 and not ancient:
-        head += f" who looks {her} age"
     if desc:
         head += ", " + desc
     if extra:
